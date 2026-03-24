@@ -355,7 +355,7 @@ function App() {
         {result && (
           <div className="result-group">
             <p>Prediction: {result.prediction === 1 ? "Attrition": "No Attrition" }</p>
-            <p>Probability"  {(result.attrition_probability * 100).toFixed(2)}%</p>
+            <p>Probability:  {(result.attrition_probability * 100).toFixed(2)}%</p>
           </div>
         )}
       </div>
